@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tetris Móvil y PC</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="game">
+      <canvas id="board" width="240" height="480"></canvas>
+      <div class="sidebar">
+        <div class="info">
+          <h1>TETRIS</h1>
+          <p>Score: <span id="score">0</span></p>
+          <p>Level: <span id="level">0</span></p>
+          <p>Lines: <span id="lines">0</span></p>
+        </div>
+        <div class="next">
+          <h2>Siguiente</h2>
+          <canvas id="next" width="120" height="120"></canvas>
+        </div>
+        <button id="restart">Reiniciar</button>
+      </div>
+    </div>
+
+    
+    <div class="mobile-controls">
+      <button id="left">←</button>
+      <button id="rotate">⟳</button>
+      <button id="right">→</button>
+      <button id="down">↓</button>
+    </div>
+
+    <footer>
+      <small>Tetris adaptable — Juega en PC o móvil</small>
+    </footer>
+  </div>
+
+  <script src="java.js"></script>
+</body>
+</html>
+
